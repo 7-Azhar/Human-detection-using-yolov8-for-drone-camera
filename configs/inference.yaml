@@ -1,0 +1,3 @@
+weights: models/best_c2a_yolov8n.pt
+conf: 0.3
+imgsz: 640

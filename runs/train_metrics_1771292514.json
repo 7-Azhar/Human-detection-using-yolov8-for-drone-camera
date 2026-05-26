@@ -1,0 +1,15 @@
+{
+  "model": "yolov8n.pt",
+  "epochs": 150,
+  "imgsz": 640,
+  "batch": 16,
+  "patience": 10,
+  "device": "cuda",
+  "results": {
+    "metrics/precision(B)": 0.8542633733766466,
+    "metrics/recall(B)": 0.7603538399678327,
+    "metrics/mAP50(B)": 0.8099429197908261,
+    "metrics/mAP50-95(B)": 0.5368988863966471,
+    "fitness": 0.5368988863966471
+  }
+}
